@@ -12,3 +12,13 @@ To use the makefile, simply use the following command:
 make DAY=<#>
 # Example: make DAY=2
 ```
+
+## Using Python script
+
+To make a copy of `day.py`, go into the year folder and run:
+
+```bash
+../python.sh <DAY>
+```
+
+where `<DAY>` is the day so passing in 3 would make `day3.py`
